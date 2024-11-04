@@ -12,9 +12,9 @@ Iteration 3
 ====================================
 Search For A Patient By Criteria | Estimated: 3 | Actual: 5 |
 
-Create An Appointment | Estimated: 4 | Actual: 8 |
+Create An Appointment | Estimated: 3 | Actual: 5 |
 
-Enter Routine Checkup | Estimated: 4 | Actual: 8 |
+Enter Routine Checkup | Estimated: 4 | Actual: 6 |
 
 Search For Patient To Show His/Her Appointment Information | Estimated: 4 | Actual: 6 |
 
