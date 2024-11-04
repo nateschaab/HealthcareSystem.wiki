@@ -10,5 +10,14 @@ Edit A Patient Story Estimated: 4 Actual: 3
 
 Iteration 3
 ====================================
+Search For A Patient By Criteria
+
+Create An Appointment
+
+Enter Routine Checkup
+
+Search For Patient To Show His/Her Appointment Information
+
+Edit Appointment If Time Has Not Passed
 Iteration 4
 ====================================
