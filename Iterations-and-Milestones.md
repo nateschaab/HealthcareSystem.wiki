@@ -24,7 +24,7 @@ Iteration 4
 ====================================
 Enter Initial Diagnosis and Order Tests for a Visit | Estimated: 4 | Actual: 6 |
 
-Enter Test Results | Estimated: 2 | Actual: 3 |
+Enter Test Results | Estimated: 3 | Actual: 5 |
 
 Enter Final Diagnosis | Estimated: 1 | Actual: 1 |
 
